@@ -4,6 +4,7 @@ Please run the 'demo.m' to reproduce the experimental results.
 
 # Citation
 If you find our repository useful, please consider citing it as:
+
 bibtex
 @article{zhang2026gbagtlr,
   title={GBAGTLR: Scalable multi-view clustering via granular-ball anchor graph learning and tensor log-determinant regularization},
