@@ -1,12 +1,12 @@
 # GBAGTLR
 
-Code for my Information Fusion paper "GBAGTLR: Scalable multi-view clustering via granular-ball anchor graph learning and tensor log-determinant regularization".
+Code for the Information Fusion paper "GBAGTLR: Scalable multi-view clustering via granular-ball anchor graph learning and tensor log-determinant regularization".
 
-Please run the `demo.m` to reproduce the experimental results.
+Please run `demo.m` to reproduce the experimental results.
 
 ## Citation
 
-If you find our repository useful, please consider citing it as:
+If you find this repository useful, please consider citing our work:
 
 ```bibtex
 @article{zhang2026gbagtlr,
@@ -17,4 +17,3 @@ If you find our repository useful, please consider citing it as:
   year={2026},
   publisher={Elsevier}
 }
-```
